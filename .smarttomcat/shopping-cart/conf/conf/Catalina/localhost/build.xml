@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Context docBase="E:\project\web\Java-Servlets-and-JSP-master\ch05_ex2_email\build\web" path="/ch05_ex2_email">
+  <Resources cacheMaxSize="10240">
+    <PreResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/out/production/ch05_ex2_email" className="org.apache.catalina.webresources.DirResourceSet" webAppMount="/WEB-INF/classes"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.jms.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.jms.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.servlet.jsp.jstl.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.servlet.jsp.jstl.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.ejb.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.ejb.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.servlet.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.servlet.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.resource.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.resource.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.transaction.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.transaction.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.servlet.jsp.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.servlet.jsp.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.annotation.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.annotation.jar"/>
+    <PostResources base="E:/project/web/Java-Servlets-and-JSP-master/ch05_ex2_email/lib/javax.persistence.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/javax.persistence.jar"/>
+  </Resources>
+</Context>
